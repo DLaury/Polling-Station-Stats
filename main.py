@@ -85,3 +85,6 @@ print(f"---------------------------\n"
 
 #closing the .txt file I have open
 txtOut.close()
+
+def add_two_plus_two():
+    return 2 + 2
