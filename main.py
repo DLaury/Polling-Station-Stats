@@ -85,3 +85,5 @@ print(f"---------------------------\n"
 
 #closing the .txt file I have open
 txtOut.close()
+
+print(2+2)
